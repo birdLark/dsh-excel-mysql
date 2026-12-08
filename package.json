@@ -1,7 +1,8 @@
 {
   "name": "dsh-excel-mysql",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Excel data import page with a left sidebar entry: upload a workbook, test MySQL, create the table when missing, then import.",
+  "author": "广州数开科技有限公司 (Guangzhou Shukai Technology Co., Ltd.)",
   "type": "module",
   "license": "MIT",
   "repository": {
