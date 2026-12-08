@@ -1,0 +1,14 @@
+# Dependencies are installed by DSH when the plugin is added; the repository
+# ships sources only.
+node_modules/
+
+# Local packaging and install artifacts.
+*.tgz
+package-lock.json
+pnpm-lock.yaml
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+*.log
+.tmp/

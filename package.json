@@ -1,0 +1,63 @@
+{
+  "name": "dsh-excel-mysql",
+  "version": "0.1.0",
+  "description": "Excel data import page with a left sidebar entry: upload a workbook, test MySQL, create the table when missing, then import.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_GITHUB/dsh-excel-mysql.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB/dsh-excel-mysql/issues"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB/dsh-excel-mysql#readme",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "excel",
+    "mysql",
+    "import"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "dependencies": {
+    "mysql2": "^3.26.1",
+    "xlsx": "^0.18.5"
+  }
+}

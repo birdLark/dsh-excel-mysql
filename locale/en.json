@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Excel data import to MySQL",
+    "description": "Adds an “Excel data import” entry to the left sidebar and a page that writes a workbook into MySQL. Upload an .xlsx or .xls file, enter the host, port, user, password, and database, test the connection, then import. A missing target table is created from the sheet's columns, with column types inferred from the values; an existing table receives the rows through the columns whose names match its headers. Workbooks are parsed on the DSH host and the MySQL password travels only with the request that uses it, never stored. Requires a MySQL server reachable from the DSH host.",
+    "detail": "docs/DETAIL.md"
+  }
+}

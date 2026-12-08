@@ -1,0 +1,3 @@
+- insert:
+    - id: excel-mysql
+      name: 'dsh-excel-mysql'
