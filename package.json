@@ -6,12 +6,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB/dsh-excel-mysql.git"
+    "url": "git+https://github.com/birdLark/dsh-excel-mysql.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB/dsh-excel-mysql/issues"
+    "url": "https://github.com/birdLark/dsh-excel-mysql/issues"
   },
-  "homepage": "https://github.com/YOUR_GITHUB/dsh-excel-mysql#readme",
+  "homepage": "https://github.com/birdLark/dsh-excel-mysql#readme",
   "keywords": [
     "deepseek",
     "harness",
