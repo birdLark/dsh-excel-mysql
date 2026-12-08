@@ -1,0 +1,7 @@
+# Keep the repository and every checkout on LF: the plugin ships sources that
+# DSH loads directly, and Windows editors otherwise re-save them as CRLF.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.webp binary
+*.tgz binary
