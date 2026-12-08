@@ -15,19 +15,19 @@ An Excel data import plugin for [DeepSeek Harness](https://github.com/deepseek-a
 
 **让 DSH 里的 agent 装**
 
-> 安装插件：`github:<你的用户名>/dsh-excel-mysql`
+> 安装插件：`github:birdLark/dsh-excel-mysql`
 
 **Web 界面**
 
-插件（Plugins）→ 添加插件 → 填 `https://github.com/<你的用户名>/dsh-excel-mysql` → 安装。
+插件（Plugins）→ 添加插件 → 填 `https://github.com/birdLark/dsh-excel-mysql` → 安装。
 
 **命令行**
 
 ```bash
-dsh plugin --profile web add github:<你的用户名>/dsh-excel-mysql
+dsh plugin --profile web add github:birdLark/dsh-excel-mysql
 ```
 
-固定某个版本：`github:<用户名>/dsh-excel-mysql#v0.1.0`。
+固定某个版本：`github:birdLark/dsh-excel-mysql#v0.1.0`。
 
 安装完成后**刷新一次页面**，左侧栏会出现「Excel 数据导入」。
 
@@ -65,7 +65,7 @@ dsh plugin --profile web add github:<你的用户名>/dsh-excel-mysql
 
 本地联调可以直接按绝对路径安装（DSH 会把它做成 `link:`）：
 
-> 安装插件：`E:\path\to\dsh-excel-mysql`
+> 安装插件：`D:\plugins\dsh-excel-mysql`
 
 这样改完代码刷新页面即可；从 GitHub 安装的是打包副本，改完需要重新安装。
 
